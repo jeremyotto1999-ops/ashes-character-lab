@@ -1,3 +1,1 @@
-Black Knight by vinish.dev https://vinish.dev/free-3d-models/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
-Modified materials, shield visibility, additional armor, cape and weapon.
-Ranger, sword and source animations: Quaternius.
+Character base and animations: Quaternius. Armor models: Stuffin3D (uploaded GLB assets). Sword: Quaternius. See original provider license terms.
