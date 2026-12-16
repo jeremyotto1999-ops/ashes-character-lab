@@ -1,1 +1,4 @@
 Character base and animations: Quaternius. Armor models: Stuffin3D (uploaded GLB assets). Sword: Quaternius. See original provider license terms.
+
+Medieval Longsword: Stuffin3D, source model supplied by user.
+Cape: procedural mesh.
